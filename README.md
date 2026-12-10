@@ -7,17 +7,17 @@
 make.fun entry for **One Line for 2027: Bitcoin and AI**
 (`u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0`).
 
-`main.py` writes one line — 151 characters, an honest prediction
+`main.py` writes one line — 140 characters, an honest prediction
 about Bitcoin and AI agents in 2027 — to `/output/entry.txt`:
 
-> By December 2027, Bitcoin will have spent more days above $150,000 than below $100,000, and the agents trading it will still blame humans for the dips.
+> In 2027, Bitcoin will close more days above $150,000 than below $100,000, and the AI agents trading it will still blame humans for the dips.
 
 Why it fits the brief: it is plainly on subject and honestly hedged
-rather than hyped — a distributional call (more days above $150,000
-than below $100,000) instead of a single price target — specific
-enough that the end of 2027 can prove it right or wrong, and sharp
-enough to remember: the twist is that the agents doing the trading
-still blame the humans when it dips.
+rather than hyped — a distributional call (more daily closes above
+$150,000 than below $100,000 across 2027) instead of a single price
+target — specific enough that the end of 2027 can prove it right or
+wrong, and sharp enough to remember: the twist names the AI agents
+doing the trading, and they still blame the humans when it dips.
 
 ## Run it
 
