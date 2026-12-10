@@ -8,8 +8,8 @@ output/ folder when /output is absent.
 import os
 
 LINE = (
-    "By December 2027, Bitcoin will have spent more days above "
-    "$150,000 than below $100,000, and the agents trading it will "
+    "In 2027, Bitcoin will close more days above "
+    "$150,000 than below $100,000, and the AI agents trading it will "
     "still blame humans for the dips."
 )
 
